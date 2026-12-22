@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipper - Privacy Policy</title>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header><a href="index.html" class="brand">Clipper</a>
+<nav><a href="index.html">Home</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Service</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="small">Last updated: 22 December 2026</p>
+
+<h2>1. Who we are</h2>
+<p>Clipper is a private, internal software tool operated by an independent creator (the "Operator"). It is used only by
+the Operator to manage the Operator's own YouTube channels (currently "Doc Pods" and "Standup Pods"). It is not offered,
+sold or distributed to anyone else, and it has no public sign-up.</p>
+
+<h2>2. YouTube API Services</h2>
+<p>Clipper uses the YouTube API Services. By using Clipper, you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Information obtained through the YouTube API
+Services is also governed by the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+<h2>3. What data Clipper accesses, collects and stores</h2>
+<p><b>Authorized data (the Operator's own channels)</b>, accessed only after the channel owner signs in with Google (OAuth 2.0):</p>
+<ul>
+<li>basic channel information (channel ID, title) to confirm which channel is selected;</li>
+<li>the list of videos uploaded by Clipper, their title, description, tags, privacy status and publish time;</li>
+<li>public statistics (views, likes, comments) and YouTube Analytics reports (watch time, average view duration, audience countries) of those videos.</li>
+</ul>
+<p>Clipper uses this data to upload and publish the Operator's own Shorts, to record when each one was published, and to
+measure how they perform so the Operator can improve future videos.</p>
+<p><b>Non-authorized public data</b> (public information about other videos, read without signing in on behalf of their owners):</p>
+<ul>
+<li>public search results and public statistics (title, channel name, publish date, duration, view and like counts) of
+Shorts related to the clipping campaigns the Operator takes part in;</li>
+<li>public subscriber counts of the channels that run those campaigns.</li>
+</ul>
+<p>Clipper uses this public data only to avoid publishing moments that many other channels have already published.
+This data is kept for no more than 30 days: after 30 days it is automatically deleted or refreshed.</p>
+<p>Clipper does <b>not</b> collect or store YouTube or Google passwords, and it never accesses data of other users' accounts.
+Sign-in happens on Google's own pages; Clipper only receives an authorization token, stored locally on the Operator's computer.</p>
+
+<h2>4. Cookies and device data</h2>
+<p>Clipper is a desktop tool and this website is static. Neither places cookies or similar technologies on users' devices or
+browsers, and neither collects information from users' devices, apart from the authorization token that the channel owner
+chooses to save on their own computer when signing in. This website is hosted on GitHub Pages: GitHub may log visitors' IP
+addresses for security purposes, as described in the
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+<h2>5. Sharing</h2>
+<p>Data obtained through the YouTube API Services is stored on the Operator's computer. It is never sold and never used for
+advertising. It is disclosed to one service provider only: some steps are carried out by an artificial intelligence service,
+the Claude models of <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, which processes on the Operator's behalf
+titles and view counts of public videos (to recognise moments that other channels have already published) and titles and
+statistics of the Operator's own videos (to understand which clips work better). Authorization tokens are never sent to it.
+No other third party receives this data. (Video titles and links that the Operator submits to a clipping campaign are submitted by the Operator,
+for the Operator's own published videos.)</p>
+
+<h2>6. Storage, refresh and deletion</h2>
+<ul>
+<li>Non-authorized public data: deleted or refreshed within 30 days (automatic daily clean-up).</li>
+<li>Authorized data of the Operator's channels: kept only as long as needed to measure the channel's results. Every 30 days
+Clipper verifies that its authorization is still valid and that each video still exists; statistics of deleted videos, or of
+channels whose authorization is no longer valid for more than 30 days, are deleted.</li>
+<li>You can ask for deletion of all stored data at any time (see section 8). Deletion is completed within 7 days.</li>
+</ul>
+
+<h2>7. How to revoke access</h2>
+<p>In addition to the deletion procedure below, you can revoke Clipper's access to your data at any time through the Google
+security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+When access is revoked, all data obtained through that authorization is deleted within 7 days.</p>
+
+<h2>8. Deleting stored data</h2>
+<p>To delete everything Clipper has stored, the Operator runs <code>python -m clipper.dati cancella --conferma</code>, or you
+can ask us by email (section 9). Deleting the data stored by Clipper does not in any way affect data stored by YouTube: to
+delete videos or other data on YouTube itself, use YouTube (for example YouTube Studio).</p>
+
+<h2>9. Contact</h2>
+<p>For questions or complaints about Clipper's privacy practices, write to: <a href="mailto:mystudiokit@gmail.com">mystudiokit@gmail.com</a>.</p>
+
+<h2>10. Changes</h2>
+<p>If Clipper starts to use data in a way not covered by this policy, this page will be updated before that happens and the
+channel owner will be asked to accept the new version.</p>
+</main>
+<footer>Clipper uses YouTube API Services. <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+<a href="http://www.google.com/policies/privacy">Google Privacy Policy</a></footer>
+</body>
+</html>
